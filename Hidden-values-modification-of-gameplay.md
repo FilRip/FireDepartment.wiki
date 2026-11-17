@@ -1,0 +1,45 @@
+A file will be saved in "Save" subfolder called : FD3_CSharp_options.json
+
+You can change or activate/desactivate stuff that change the gameplay
+
+    "HeatFactor": 4,
+
+    "SmokeFactor": 0.08,
+
+    "AmbulanceHeal": 12,
+
+    "ReviveStamina": 0.35,
+
+    "VehicleFireFactor": 1.5,
+
+    "AutoAttackRange": 2,
+
+    "AttackBackOff": 0.5,
+
+    "StaminaLoss": 0.25,
+
+    "CarrySpeed": 0.6,
+
+    "ArrowShiftSpeed": 4.8,
+
+    "FlameSpeed": 10,
+
+    "FlameSpeedVariation": 4,
+
+    "ObjectiveTimeFactor": 2,
+
+    "OnlyOneOnLadder": false,
+
+    "FireSpreadRadiusFactor": 1,
+
+    "ReanimateFirefighter": false,
+
+    "EnableDeath": false,
+
+    "ConsciousTime": 300,
+
+    "DeathTime": 300,
+
+    "DeathFireFactor": 2,
+
+    "DeathFireRange": 0
