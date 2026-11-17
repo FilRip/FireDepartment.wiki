@@ -1,3 +1,3 @@
 Welcome to the Open Fire Department wiki!
 
-List of keys during game
+[List of keys during game](https://github.com/FilRip/FireDepartment/wiki/List-of-keys-during-game)
