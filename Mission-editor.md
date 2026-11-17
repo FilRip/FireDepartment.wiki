@@ -1,0 +1,1 @@
+[Link to script functions](https://github.com/FilRip/FireDepartment/blob/master/docs/SCRIPT_COMMANDS.md)
