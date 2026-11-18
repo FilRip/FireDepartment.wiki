@@ -5,4 +5,4 @@ Do not forget to route it to your computer on your internet box, if you want to 
 Do not forget to allow the port in your firewall too if you have one (or allow the application "OpenFD.exe")
 
 ---------------
-On mutiplayers games, ALL players can control ALL firefighters units
+On mutiplayers games, ALL players can control ALL firefighters units, everytimes. There is no restrictions
