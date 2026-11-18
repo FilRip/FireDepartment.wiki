@@ -6,5 +6,7 @@ Do not forget to allow the port in your firewall too if you have one (or allow t
 
 For this time, there is no master server to list all players on internet. Until we buy/make one, you must use IP Address to join your friends/others players
 
+Multiplayers support up to 8 players on same server
+
 ---------------
 On mutiplayers games, ALL players can control ALL firefighters units, everytimes. There is no restrictions
