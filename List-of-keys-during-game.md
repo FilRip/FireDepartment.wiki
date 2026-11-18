@@ -51,6 +51,8 @@ Press B to show/hide shadow
 
 ----------
 # Others :
+Press S to mute/demute all sounds
+
 Press Ctrl+D to go to debug/cheats mode (only on solo)
 
 Press Escape or Space bar to pause and show menu
