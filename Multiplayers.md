@@ -1,6 +1,8 @@
 The game use the port UDP 27999
 
-Do not forget to route it to your computer on your internet box.
+Do not forget to route it to your computer on your internet box, if you want to play online through internet (instead of LAN)
+
+Do not forget to allow the port in your firewall too if you have one (or allow the application "OpenFD.exe")
 
 ---------------
 On mutiplayers games, ALL players can control ALL firefighters units
