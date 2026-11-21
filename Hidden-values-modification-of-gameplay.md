@@ -38,7 +38,7 @@ You can change or activate/desactivate stuff that change the gameplay
 
     "EnableDeath": false, <--- Enable/Disable possibility that civilian or firefighters can die
 
-    "ConsciousTime": 300, <--- Seconds that concious civilian stay before get unconscious
+    "ConsciousTime": 300, <--- Seconds that conscious civilian stay before get unconscious
 
     "DeathTime": 300, <--- Seconds before civilian or fire fighters get die when unconscious
 
