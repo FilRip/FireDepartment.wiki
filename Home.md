@@ -5,3 +5,5 @@ Welcome to the Open Fire Department wiki!
 [Missions Editor](https://github.com/FilRip/FireDepartment/wiki/Missions-editor)
 
 [Mutiplayers](https://github.com/FilRip/FireDepartment/wiki/Multiplayers)
+
+[Hidden properties to change gameplay without modify the code](https://github.com/FilRip/FireDepartment/wiki/Hidden-values-modification-of-gameplay)
