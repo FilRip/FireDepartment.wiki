@@ -18,7 +18,7 @@ You can change or activate/desactivate stuff that change the gameplay
 
     "StaminaLoss": 0.25,
 
-    "CarrySpeed": 0.6,
+    "CarrySpeed": 0.6, <--- Change speed walking when fire fighter carrying body
 
     "ArrowShiftSpeed": 4.8,
 
@@ -26,14 +26,15 @@ You can change or activate/desactivate stuff that change the gameplay
 
     "FlameSpeedVariation": 4,
 
-    "ObjectiveTimeFactor": 2,
+    "ObjectiveTimeFactor": 2, <--- When objectives have time limit, this will multiply the limit by this number
 
     "OnlyOneOnLadder": false, <--- Enable/Disable that only one firefighter can use the ladder of vehicle at the same time.
                                    If enabled, the others wait next to ladder until the one on ladder leave it.
 
     "FireSpreadRadiusFactor": 1,
 
-    "ReanimateFirefighter": false,
+    "ReanimateFirefighter": false, <--- If enabled, all fire fighters that reanimate others fire fighters.
+                                        If disabled, only the medic can reanimate fire fighers. The others just carrying them to the ambulance, like a cilivian
 
     "EnableDeath": false, <--- Enable/Disable possibility that civilian or firefighters can die
 
