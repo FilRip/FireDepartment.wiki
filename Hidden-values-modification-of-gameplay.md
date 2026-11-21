@@ -12,7 +12,7 @@ You can change or activate/desactivate stuff that change the gameplay
 
     "VehicleFireFactor": 1.5,
 
-    "AutoAttackRange": 2,
+    "AutoAttackRange": 2, <--- Multiply the range where the fire fighters auto attack fire in their view
 
     "AttackBackOff": 0.5,
 
