@@ -4,4 +4,4 @@
 
 Press Escape key to see/modify global properties of mission (name, title, position of sun, ...)
 
-When drag'n drop 3D object on scene, press arrow key rotate it before release left button
+When drag'n drop 3D object on scene, press arrow key to rotate it before release left button
