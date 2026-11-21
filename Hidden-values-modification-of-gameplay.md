@@ -31,7 +31,7 @@ You can change or activate/desactivate stuff that change the gameplay
     "OnlyOneOnLadder": false, <--- Enable/Disable that only one firefighter can use the ladder of vehicle at the same time.
                                    If enabled, the others wait next to ladder until the one on ladder leave it.
 
-    "FireSpreadRadiusFactor": 1,
+    "FireSpreadRadiusFactor": 1, <--- Factor to multiply the range of fire propagation
 
     "ReanimateFirefighter": false, <--- If enabled, all fire fighters that reanimate others fire fighters.
                                         If disabled, only the medic can reanimate fire fighers. The others just carrying them to the ambulance, like a cilivian
@@ -42,6 +42,6 @@ You can change or activate/desactivate stuff that change the gameplay
 
     "DeathTime": 300, <--- Seconds before civilian or fire fighters get die when unconscious
 
-    "DeathFireFactor": 2,
+    "DeathFireFactor": 2, <--- Ratio that loss heal for civilian and fire fighters when they are next to a fire
 
-    "DeathFireRange": 0
+    "DeathFireRange": 0 <--- 0 = disabled. The range, in centimeter that a fire can propagate
