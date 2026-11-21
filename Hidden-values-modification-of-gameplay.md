@@ -1,4 +1,4 @@
-A file will be saved in "Save" subfolder called : FD3_CSharp_options.json
+A file will be saved in "Save" subfolder called : OpenFD_options.json
 
 You can change or activate/desactivate stuff that change the gameplay
 
