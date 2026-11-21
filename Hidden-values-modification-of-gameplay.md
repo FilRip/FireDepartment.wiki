@@ -28,13 +28,13 @@ You can change or activate/desactivate stuff that change the gameplay
 
     "ObjectiveTimeFactor": 2,
 
-    "OnlyOneOnLadder": false,
+    "OnlyOneOnLadder": false, <--- Enable/Disable that only one firefighter can use the ladder of vehicle. If enabled, the others wait next to ladder until the one on ladder leave it.
 
     "FireSpreadRadiusFactor": 1,
 
     "ReanimateFirefighter": false,
 
-    "EnableDeath": false,
+    "EnableDeath": false, <--- Enable/Disable possibility that civilian or firefighters can die
 
     "ConsciousTime": 300,
 
