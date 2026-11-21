@@ -2,29 +2,29 @@ A file will be saved in "Save" subfolder called : OpenFD_options.json
 
 You can change or activate/desactivate stuff that change the gameplay
 
-    "HeatFactor": 4,
+    "HeatFactor": 4, <--- Effect(ratio) of fire heat on the heal of fire fighters
 
-    "SmokeFactor": 0.08,
+    "SmokeFactor": 0.08, <--- Effect(ratio) of smoke on the heal of fire fighters
 
-    "AmbulanceHeal": 12,
+    "AmbulanceHeal": 12, <--- How many the ambulance heal per seconds (when fire fighters are next to it)
 
-    "ReviveStamina": 0.35,
+    "ReviveStamina": 0.35, <--- Ratio of heal give back when reanimate fire fighters
 
-    "VehicleFireFactor": 1.5,
+    "VehicleFireFactor": 1.5, <--- Ratio of damage that the fire give to vehicles, per seconds
 
     "AutoAttackRange": 2, <--- Multiply the range where the fire fighters auto attack fire in their view
 
-    "AttackBackOff": 0.5,
+    "AttackBackOff": 0.5, <--- Ratio that fire fighters get back when fire that is currently attack is too close
 
-    "StaminaLoss": 0.25,
+    "StaminaLoss": 0.25, <--- Global speed of heal loss by fire fighters (multiply the HeatFactor and SmokeFactor)
 
     "CarrySpeed": 0.6, <--- Change speed walking when fire fighter carrying body
 
     "ArrowShiftSpeed": 4.8, <--- When press Shift, multiply the speed of move camera with arrow keys
 
-    "FlameSpeed": 10,
+    "FlameSpeed": 10, <--- Number of frame for animate the fire
 
-    "FlameSpeedVariation": 4,
+    "FlameSpeedVariation": 4, <--- Vary the flame between two of them, by change number of frame to animate fire (random number between 0 and this number)
 
     "ObjectiveTimeFactor": 2, <--- When objectives have time limit, this will multiply the limit by this number
 
