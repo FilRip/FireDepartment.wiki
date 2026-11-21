@@ -20,7 +20,7 @@ You can change or activate/desactivate stuff that change the gameplay
 
     "CarrySpeed": 0.6, <--- Change speed walking when fire fighter carrying body
 
-    "ArrowShiftSpeed": 4.8,
+    "ArrowShiftSpeed": 4.8, <--- When press Shift, multiply the speed of move camera with arrow keys
 
     "FlameSpeed": 10,
 
