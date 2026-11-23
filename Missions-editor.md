@@ -26,7 +26,7 @@ Note : When import 3D models, the Editor will ask you if it must auto generate t
 
 There is 2 ways to do this :
 
-1. NOT recommanded, but some missions do like that : (for example, roof of shed in Mriyat mission) Remove objets by scripting. Simply put a black rectangle as object 3D in the scene. And so, in scripting, when a firefighter enter the shed, ask in scripting, to remove this 3D object (black rectangle) to see under.
+1. Remove objets by scripting. Simply put a black rectangle as object 3D in the scene. And so, in scripting, when a firefighter enter the shed, ask in scripting, to remove this 3D object (black rectangle) to see under.
 2. Respect the names :
 
 <u>ROOF</u>
