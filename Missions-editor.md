@@ -29,15 +29,21 @@ There is 2 ways to do this :
 1. NOT recommanded, but some missions do like that : (for example, roof of shed in Mriyat mission) Remove objets by scripting. Simply put a black rectangle as object 3D in the scene. And so, in scripting, when a firefighter enter the shed, ask in scripting, to remove this 3D object (black rectangle) to see under.
 2. Respect the names :
 
-ROOF The rectangle in the model that will be removed when firefighters enter, must be named like "MyObject_ROOF".
+<u>ROOF</u>
+
+The rectangle in the model that will be removed when firefighters enter, must be named like "MyObject_ROOF".
 
 So the name contain <b>"_ROOF"</b> at the end.
+
+<u>ROOMS</u>
 
 For rooms. If you have, for example a house with 2 rooms. walls and ground must have it's own name. 
 
 So for example of 2 rooms : one called "MyHouse_ROOM1" and the other : "MyHouse_ROOM2" (<b>_ROOMX</b>)
 
 Each room have it's own ground, and so, it's own roof. So, add the black rectangle of each room, called "MyHouse_ROOM1_MASK" and "MyHouse_ROOM2_MASK" (<b>_ROOMX_MASK</b>)
+
+<u>FACADE</u>
 
 At the end : the facade of house.
 
