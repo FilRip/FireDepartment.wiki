@@ -7,3 +7,5 @@ Welcome to the Open Fire Department wiki!
 [Mutiplayers](https://github.com/FilRip/FireDepartment/wiki/Multiplayers)
 
 [Hidden properties to change gameplay without modify the code](https://github.com/FilRip/FireDepartment/wiki/Hidden-values-modification-of-gameplay)
+
+[Addons](https://github.com/FilRip/FireDepartment/wiki/Addons)
