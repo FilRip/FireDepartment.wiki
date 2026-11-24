@@ -9,3 +9,10 @@ To install the 4K textures addons : extract the Textures4K.zip in the root of yo
 The 4K Textures addons is only supported by OpenFD engine. Launch "Fire Department" original game (2 or 3) still use his own textures
 
 If you change "Textures quality" in Options of OpenFD, only not replaced 4K textures are affected. The others, the textures included in 4K version are always loaded, regardless textures quality selected
+
+----
+To remove 4K Textures :
+- Delete \Data\Gfx\Textures\_cache folder
+- Delete \Data\Gfx\Effect\Shaders folder
+
+in your root of game files (or in "demo" subfolder of OpenFD)
