@@ -12,7 +12,7 @@ If you change "Textures quality" in Options of OpenFD, only not replaced 4K text
 
 ----
 To remove 4K Textures :
-- Delete \Data\Gfx\Textures\_cache folder
+- Delete \Data\Gfx\Textures\\_cache folder
 - Delete \Data\Gfx\Effect\Shaders folder
 
 in your root of game files (or in "demo" subfolder of OpenFD)
