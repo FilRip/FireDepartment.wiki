@@ -16,3 +16,6 @@ To remove 4K Textures :
 - Delete \Data\Gfx\Effect\Shaders folder
 
 in your root of game files (or in "demo" subfolder of OpenFD)
+<br><br><br><br>
+------------
+<i>These textures have been made using originals textures and upscaled/cleaned by Upscayl : https://upscayl.org/</i>
