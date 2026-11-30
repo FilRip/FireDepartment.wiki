@@ -35,6 +35,8 @@ Press right mouse button on fire to extinguish it
 
 Press right mouse button on item that changed your mouse cursor to do the action (break window, break door, open door, repair, ...)
 
+Double click on a firefigther to drop a body, if he's carrying one.
+
 --------
 # Mode :
 Press D to change units to defense mode, they don't move, and only attack fire in it's view
