@@ -17,6 +17,8 @@ Hold Shift to speed up move/rotation camera
 
 Use wheel mouse to zoom in/out
 
+Press Alt to enable/disable follow camera on selected unit.
+
 -------------
 # Selection :
 Press left mouse button to select units
@@ -49,10 +51,14 @@ Press I to show/hide objectives
 
 Press B to show/hide shadow
 
+Press P to show/hide preview camera on top right of screen
+
 ----------
 # Others :
 Press S to mute/demute all sounds
 
 Press Ctrl+D to go to debug/cheats mode (only on solo)
+
+Press Alt+Enter to go to fullscreen or windowed mode
 
 Press Escape or Space bar to pause and show menu
