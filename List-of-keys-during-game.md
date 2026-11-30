@@ -43,8 +43,6 @@ Press D to change units to defense mode, they don't move, and only attack fire i
 
 Press A to cancel defense mode
 
-Press Alt to go to follow mode camera. The camera automaticaly follow the firefighter
-
 -------
 # HUD :
 Press M to show/hide mini-map
