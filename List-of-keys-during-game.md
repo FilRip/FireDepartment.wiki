@@ -53,7 +53,7 @@ Press I to show/hide objectives
 
 Press B to show/hide shadow
 
-Press P to show/hide preview camera on top right of screen
+Press P to show/hide preview camera on bottom right of screen
 
 ----------
 # Others :
