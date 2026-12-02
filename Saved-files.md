@@ -7,8 +7,8 @@ You can save the game, anytime, by Pause menu during game
 
 All saved games are stored to "FD3_CSharp_parties" subfolder of "Save" subfolder
 
--------
-#Replay
+--------
+# Replay
 You can save replay anytime during game by Pause menu
 
 A replay is all you have do from the start of mission to the moment you decide to save the replay
@@ -20,4 +20,4 @@ You will have a view like this :
 You can do what you want with the camera during a replay. And a control appear on top center of screen to Play/Pause/fast forward, fast backward and choice the speed of the game. Like a video
 
 -------
-All files can be shared with your friends
+<b>All files can be shared with your friends</b>
