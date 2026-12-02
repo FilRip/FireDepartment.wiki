@@ -18,7 +18,12 @@ You can watch them from the main menu. Select "Replay"
 You will have a view like this :
 <p align="center"><img src="https://github.com/FilRip/FireDepartment/blob/master/docs/replay.png"></p>
 
-You can do what you want with the camera during a replay. And a control appear on top center of screen to Play/Pause/fast forward/fast backward and choice the speed of the game. Like a video.
+You can do what you want with the camera during a replay. And a control appear on top center of screen to :
+- Play
+- Pause
+- Fast forward
+- Fast backward
+- and choice the speed of the game. Like a video.
 
 Press left arrow key do a fast backward
 
