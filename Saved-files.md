@@ -1,0 +1,23 @@
+# Options
+All options have been saved to "Save" folder on root of the files game, or root of "demo" subfolder if you play the demo verion
+
+-----------
+# Game save
+You can save the game, anytime, by Pause menu during game
+
+All saved games are stored to "FD3_CSharp_parties" subfolder of "Save" subfolder
+
+-------
+#Replay
+You can save replay anytime during game by Pause menu
+
+A replay is all you have do from the start of mission to the moment you decide to save the replay
+
+You can watch them from the main menu. Select "Replay"
+
+You will have a view like this :
+[Replay](https://github.com/FilRip/FireDepartment/blob/master/docs/replay.png)
+You can do what you want with the camera during a replay. And a control appear on top center of screen to Play/Pause/fast forward, fast backward
+
+-------
+All files can be shared with your friends
