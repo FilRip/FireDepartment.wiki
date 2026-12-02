@@ -20,5 +20,9 @@ You will have a view like this :
 
 You can do what you want with the camera during a replay. And a control appear on top center of screen to Play/Pause/fast forward/fast backward and choice the speed of the game. Like a video.
 
+Press left arrow key do a fast backward
+
+Press right arrow key do a fast forward
+
 -------
 <b>All files can be shared with your friends</b>
