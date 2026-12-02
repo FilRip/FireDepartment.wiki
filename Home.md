@@ -8,6 +8,6 @@ Welcome to the Open Fire Department wiki!
 
 [Hidden properties to change gameplay without modify the code](https://github.com/FilRip/FireDepartment/wiki/Hidden-values-modification-of-gameplay)
 
-[Save Game and Replay](https://github.com/FilRip/FireDepartment/wiki/Saved-files
+[Save Game and Replay](https://github.com/FilRip/FireDepartment/wiki/Saved-files)
 
 [Addons](https://github.com/FilRip/FireDepartment/wiki/Addons)
