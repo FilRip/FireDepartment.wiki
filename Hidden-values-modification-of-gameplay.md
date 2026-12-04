@@ -45,3 +45,9 @@ You can change or activate/desactivate stuff that change the gameplay
     "DeathFireFactor": 2, <--- Ratio that loss heal for civilian and fire fighters when they are next to a fire
 
     "DeathFireRange": 0 <--- 0 = disabled. The range, in centimeter that a fire can propagate
+
+    "HoseMaxLength": 15000, <--- Size, in centimeter, of pipe of firefighters
+
+    "SupplyHoseMaxLength": 2000, <--- Size, in centimeter, of pipe to join vehicle to fire hydrant
+
+    "EnableHoses": true, <--- Enable/Disable hoses/pipes
