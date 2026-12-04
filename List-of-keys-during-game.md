@@ -19,6 +19,8 @@ Use wheel mouse to zoom in/out
 
 Press Alt to enable/disable follow camera on selected unit.
 
+Press F to change view to : 3D view (default), FPS, TPS
+
 -------------
 # Selection :
 Press left mouse button to select units
@@ -36,6 +38,8 @@ Press right mouse button on fire to extinguish it
 Press right mouse button on item that changed your mouse cursor to do the action (break window, break door, open door, repair, ...)
 
 Double click on a firefigther to drop a body, if he's carrying one.
+
+Double click on a firefighter, if hoses are enabled, and firefighter have a hose, he will drop it on the floor
 
 --------
 # Mode :
