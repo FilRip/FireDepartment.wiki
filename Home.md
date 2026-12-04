@@ -11,3 +11,5 @@ Welcome to the Open Fire Department wiki!
 [Save Game and Replay](https://github.com/FilRip/FireDepartment/wiki/Saved-files)
 
 [Addons](https://github.com/FilRip/FireDepartment/wiki/Addons)
+
+[Install/Run on MacOS](https://github.com/FilRip/FireDepartment/wiki/MacOS)
