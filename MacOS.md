@@ -16,7 +16,7 @@ Open Terminal (Applications > Utilities), type:
 
 	xattr -dr com.apple.quarantine 
 
-(ensure there is a space at the end), drag the OpenFD-macOS-… folder into the Terminal window, and press Enter.
+<u>(ensure there is a space at the end)</u>, drag the OpenFD-macOS-… folder into the Terminal window, and press Enter.
 
 3. For the demo version: no further action is needed; it is provided (in the "demo" folder). 
 
