@@ -70,6 +70,10 @@ Press Escape or Space bar to pause and show menu
 --------------------------
 # Gamepad, game controller
 
+Use left stick to move camera
+
+Use right stick to rotate camera
+
 Press A to select/add unit under the selector that is in center of the screen to the curent selection
 
 Press B to remove selected unit
