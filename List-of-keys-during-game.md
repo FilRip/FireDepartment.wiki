@@ -70,7 +70,7 @@ Press Escape or Space bar to pause and show menu
 --------------------------
 # Gamepad, game controller
 
-Press A to select unit under the selector that is in center of the screen
+Press A to select/add unit under the selector that is in center of the screen to the curent selection
 
 Press B to remove selected unit
 
