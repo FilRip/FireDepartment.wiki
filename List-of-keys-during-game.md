@@ -66,3 +66,26 @@ Press Ctrl+D to go to debug/cheats mode (only on solo)
 Press Alt+Enter to go to fullscreen or windowed mode
 
 Press Escape or Space bar to pause and show menu
+
+--------------------------
+# Gamepad, game controller
+
+Press A to select unit under the selector that is in center of the screen
+
+Press B to remove selected unit
+
+Press A on fire, or object that can be interact, to show a list of available action, use left stick to select the action to do by pressing A, or press B to cancel current action
+
+Press LT to zoom out and RT to zoom in
+
+Press LB to set camera on previous unit, press RB to set camera on next unit
+
+Press Start to Pause the game
+
+Press Back to go to list of objectives and use up/down to select one
+
+Press Up or Down with the directional pad to go to reinforcements selection
+
+Press Y to select all units on foot, Press Y more than 2 seconds to select all units, including vehicles
+
+Press units selected, press X to send units to vehicles to save civilians or to reload of waters or send firefighters to nursing station if they have less than 10% of life
