@@ -88,4 +88,4 @@ Press Up or Down with the directional pad to go to reinforcements selection
 
 Press Y to select all units on foot, Press Y more than 2 seconds to select all units, including vehicles
 
-Press units selected, press X to send units to vehicles to save civilians or to reload of waters or send firefighters to nursing station if they have less than 10% of life
+When some units are selected, press X to send units to vehicles to save civilians or to reload of waters or send firefighters to nursing station if they have less than 10% of life
