@@ -13,3 +13,5 @@ Welcome to the Open Fire Department wiki!
 [Addons](https://github.com/FilRip/FireDepartment/wiki/Addons)
 
 [Install/Run on MacOS](https://github.com/FilRip/FireDepartment/wiki/MacOS)
+
+[Android/iPhone/iPad](https://github.com/FilRip/FireDepartment/wiki/Portable)
